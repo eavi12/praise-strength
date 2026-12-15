@@ -1,4 +1,4 @@
-const CACHE = "praise-shell-v37";
+const CACHE = "praise-shell-v38";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
